@@ -1,0 +1,4 @@
+interface:
+  display_name: "内容选题到初稿"
+  short_description: "从用户定位和素材生成内容选题、标题矩阵与平台化初稿。"
+  default_prompt: "Use $content-topic-draft to run a content topic-to-first-draft workflow from my positioning and materials."
